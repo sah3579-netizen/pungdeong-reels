@@ -12,7 +12,7 @@ T = sum(s["dur"] for s in json.load(open(pl, encoding="utf-8"))["shots"])
 src = R / "완성" / "인스타" / f"{n}_IG.mp4"
 # 12/16 사용자 '먼가 잘려있어': 자르는 곳(T) 바로 앞에서 새 문장('남은 방은…')이 시작되면 그 문장 앞 쉼에서 소리를 끝냄
 import re as _re
-_nar = pd / "narration_esther_f.mp3"
+_nar = pd / (json.load(open(pl, encoding="utf-8")).get("audio") or "narration_esther_f.mp3")   # 12/17: plan 의 audio 기준
 if not _nar.exists(): _nar = pd / "narration_esther.mp3"
 TA = T
 if _nar.exists():
