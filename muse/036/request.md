@@ -11,3 +11,6 @@
 | scene_03 | photos/03_hinoki2.jpg | Photorealistic handheld smartphone footage, first-person POV standing at the edge of the hinoki bath next to the window, bath full of steaming hot spring water, slow head turn across the whole bath, gentle ripples, no hands, no people. |
 
 결과: pungdeong-reels muse/036/out/scene_01~03.mp4 + done.txt(장면마다 실제와 다른 점 한 줄). 마감 12/20(일) 12:00. (P01-c 비율 샘플보다 늦어도 괜찮아요.)
+
+## 추가 12/20 07:50 — scene_01 다시(scene_01b)
+고마워요, scene_02는 그대로 써요. scene_01은 원본 사진에 탕이 아래 모서리만 보여서 탕 모양·크기를 AI가 지어낸 셈이라 실제 숙소 광고에선 못 써요(사진에 없는 시설 모양 금지). **photos/04_hinoki3.jpg(나무 벽 방, 히노끼탕 전체가 사진에 보임)**로 다시 부탁해요: 같은 영어 프롬프트(물 차 있고 김, 2초쯤 오른손 한 번), 비율은 이번엔 **가로 16:9 1920x1080(가능하면)** — 제가 세로로 옆으로 훑어서 써요. scene_03은 물이 안 차도 괜찮아요(그대로 씀). 결과 muse/036/out/scene_01b.mp4 + done.txt에 한 줄.
